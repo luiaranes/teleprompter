@@ -1,0 +1,168 @@
+{
+ "name": "Fixtures/adlib_reanchor",
+ "script": "Welcome back to the workshop. Today we build a small wooden bookshelf from scratch.\n\nFirst, measure every board twice before cutting anything. Sand the edges until they feel smooth.\n\nNext, attach the shelves using brass screws and a steady drill. Finally, apply a thin coat of varnish.",
+ "updates": [
+  {
+   "text": "Welcome",
+   "isFinal": false
+  },
+  {
+   "text": "Welcome back",
+   "isFinal": false
+  },
+  {
+   "text": "Welcome back to",
+   "isFinal": false
+  },
+  {
+   "text": "Welcome back to the",
+   "isFinal": false
+  },
+  {
+   "text": "Welcome back to the workshop.",
+   "isFinal": false
+  },
+  {
+   "text": "Welcome back to the workshop.",
+   "isFinal": true
+  },
+  {
+   "text": "so",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly I",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly I think",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly I think wood",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly I think wood is",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly I think wood is just",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly I think wood is just wonderful",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly I think wood is just wonderful stuff",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly I think wood is just wonderful stuff you",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly I think wood is just wonderful stuff you know",
+   "isFinal": false
+  },
+  {
+   "text": "so honestly I think wood is just wonderful stuff you know",
+   "isFinal": true
+  },
+  {
+   "text": "Today",
+   "isFinal": false
+  },
+  {
+   "text": "Today we",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small wooden",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small wooden bookshelf",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small wooden bookshelf from",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small wooden bookshelf from scratch.",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small wooden bookshelf from scratch.",
+   "isFinal": true
+  },
+  {
+   "text": "First,",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board twice",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board twice before",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board twice before cutting",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board twice before cutting anything.",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board twice before cutting anything.",
+   "isFinal": true
+  }
+ ],
+ "checks": [
+  {
+   "after": 5,
+   "norm": "workshop"
+  },
+  {
+   "after": 27,
+   "norm": "scratch"
+  },
+  {
+   "after": 36,
+   "norm": "anything"
+  }
+ ]
+}

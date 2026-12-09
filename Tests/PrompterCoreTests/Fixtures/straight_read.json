@@ -1,0 +1,244 @@
+{
+ "name": "Fixtures/straight_read",
+ "script": "Welcome back to the workshop. Today we build a small wooden bookshelf from scratch.\n\nFirst, measure every board twice before cutting anything. Sand the edges until they feel smooth.\n\nNext, attach the shelves using brass screws and a steady drill. Finally, apply a thin coat of varnish.",
+ "updates": [
+  {
+   "text": "Welcome",
+   "isFinal": false
+  },
+  {
+   "text": "Welcome back",
+   "isFinal": false
+  },
+  {
+   "text": "Welcome back to",
+   "isFinal": false
+  },
+  {
+   "text": "Welcome back to the",
+   "isFinal": false
+  },
+  {
+   "text": "Welcome back to the workshop.",
+   "isFinal": false
+  },
+  {
+   "text": "Welcome back to the workshop.",
+   "isFinal": true
+  },
+  {
+   "text": "Today",
+   "isFinal": false
+  },
+  {
+   "text": "Today we",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small wooden",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small wooden bookshelf",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small wooden bookshelf from",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small wooden bookshelf from scratch.",
+   "isFinal": false
+  },
+  {
+   "text": "Today we build a small wooden bookshelf from scratch.",
+   "isFinal": true
+  },
+  {
+   "text": "First,",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board twice",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board twice before",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board twice before cutting",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board twice before cutting anything.",
+   "isFinal": false
+  },
+  {
+   "text": "First, measure every board twice before cutting anything.",
+   "isFinal": true
+  },
+  {
+   "text": "Sand",
+   "isFinal": false
+  },
+  {
+   "text": "Sand the",
+   "isFinal": false
+  },
+  {
+   "text": "Sand the edges",
+   "isFinal": false
+  },
+  {
+   "text": "Sand the edges until",
+   "isFinal": false
+  },
+  {
+   "text": "Sand the edges until they",
+   "isFinal": false
+  },
+  {
+   "text": "Sand the edges until they feel",
+   "isFinal": false
+  },
+  {
+   "text": "Sand the edges until they feel smooth.",
+   "isFinal": false
+  },
+  {
+   "text": "Sand the edges until they feel smooth.",
+   "isFinal": true
+  },
+  {
+   "text": "Next,",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach the",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach the shelves",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach the shelves using",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach the shelves using brass",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach the shelves using brass screws",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach the shelves using brass screws and",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach the shelves using brass screws and a",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach the shelves using brass screws and a steady",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach the shelves using brass screws and a steady drill.",
+   "isFinal": false
+  },
+  {
+   "text": "Next, attach the shelves using brass screws and a steady drill.",
+   "isFinal": true
+  },
+  {
+   "text": "Finally,",
+   "isFinal": false
+  },
+  {
+   "text": "Finally, apply",
+   "isFinal": false
+  },
+  {
+   "text": "Finally, apply a",
+   "isFinal": false
+  },
+  {
+   "text": "Finally, apply a thin",
+   "isFinal": false
+  },
+  {
+   "text": "Finally, apply a thin coat",
+   "isFinal": false
+  },
+  {
+   "text": "Finally, apply a thin coat of",
+   "isFinal": false
+  },
+  {
+   "text": "Finally, apply a thin coat of varnish.",
+   "isFinal": false
+  },
+  {
+   "text": "Finally, apply a thin coat of varnish.",
+   "isFinal": true
+  }
+ ],
+ "checks": [
+  {
+   "after": 5,
+   "norm": "workshop"
+  },
+  {
+   "after": 15,
+   "norm": "scratch"
+  },
+  {
+   "after": 24,
+   "norm": "anything"
+  },
+  {
+   "after": 32,
+   "norm": "smooth"
+  },
+  {
+   "after": 44,
+   "norm": "drill"
+  },
+  {
+   "after": 52,
+   "norm": "varnish"
+  }
+ ]
+}
